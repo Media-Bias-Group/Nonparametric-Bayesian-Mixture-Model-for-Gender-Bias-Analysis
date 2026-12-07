@@ -1,6 +1,6 @@
 # Dynamic density estimation of gender bias with an AR1-DP Beta mixture
 
-Code for the paper's model.
+Code for the model in the paper "Structural Gender Bias in News: A Bayesian Nonparametric Mixture Analysis of Female Quote Shares".
 
 The model is a Beta mixture whose weights evolve over time through an autoregressive
 Dirichlet process (AR1-DP). It is fitted with an allocation-marginalised Gibbs sampler
