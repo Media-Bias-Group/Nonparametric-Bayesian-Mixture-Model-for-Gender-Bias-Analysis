@@ -1,0 +1,14 @@
+[project]
+name = "ar1dp-gender-bias"
+version = "1.0.0"
+description = "Dynamic density estimation of gender bias in news media with an AR1-DP Beta mixture"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "arviz>=0.23,<1",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+    "pandas>=3.0.0",
+    "scikit-learn>=1.6",
+    "scipy>=1.17.0",
+]

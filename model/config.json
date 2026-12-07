@@ -1,0 +1,14 @@
+{
+  "J": 15,
+  "M": 0.4,
+  "psi": 0.85,
+  "n_iter": 225000,
+  "burnin": 25000,
+  "thin": 10,
+  "diagnostic_every": 10,
+  "checkpoint_every": 1000,
+  "mh_steps_theta": 5,
+  "save_trends": true,
+  "seeds": [101, 202, 303, 404],
+  "workers": 4
+}
