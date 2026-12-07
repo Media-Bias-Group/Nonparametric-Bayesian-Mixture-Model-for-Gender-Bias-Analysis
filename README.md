@@ -3,7 +3,7 @@
 Code for the model in the paper "Structural Gender Bias in News: A Bayesian Nonparametric Mixture Analysis of Female Quote Shares".
 
 The model is a Beta mixture whose weights evolve over time through an autoregressive
-Dirichlet process (AR1-DP). It is fitted with an allocation-marginalised Gibbs sampler
+Dirichlet process (AR1-DP). It is fitted with a Gibbs sampler
 and used to estimate the yearly distribution of the female quote share across
 region × topic series, and its trend.
 
